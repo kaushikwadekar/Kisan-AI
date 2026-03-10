@@ -1,0 +1,7 @@
+{
+  "name": "Kisan-AI",
+  "description": "An AI-powered crop disease identifier and organic treatment recommender for Indian farmers.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
